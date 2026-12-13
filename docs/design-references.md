@@ -1,0 +1,26 @@
+# Дизайн-референсы OneLife
+
+Ссылки на фотографии реального прототипа/набора игры, сохранённые из ветки `MindCraftZGDN-patch-1` (README.md, commit d7e9d4dcac90336ba83e667d58162c7f27bc2cb8). Ветка содержала их в конце README вместе с кодом; здесь они собраны отдельно как материалы для будущего дизайна сайта.
+
+- [5](https://github.com/user-attachments/assets/fb4ae6ea-88a9-4002-a4d8-60391c8bc038)
+- [005a8b3b-45d4-4e78-b0fc-640add90f291](https://github.com/user-attachments/assets/24de5a0a-7c6d-4b2b-b43a-f3caaeb41c43)
+- [4e04e135-2661-4aaf-8224-1a07a712f649](https://github.com/user-attachments/assets/de25f5b6-9634-477b-8d1e-ba7d7606ebee)
+- [4a4d2351981b48d1ac3e8ff44143ffff](https://github.com/user-attachments/assets/39c086f3-4f10-4b93-9853-f2ec18e3c3bf)
+- [3d7e144c-f026-4f78-9025-17a6d1791f4e](https://github.com/user-attachments/assets/7c002b40-d965-4bdc-86f3-3684ca8d1974)
+- [3ce5afc11c1e45ac98ab729f8fcbf2e9 png~tplv-6bxrjdptv7-image](https://github.com/user-attachments/assets/e5784211-9c73-4d7e-b123-da18fdfc0d05)
+- [3a5O-shawaM](https://github.com/user-attachments/assets/d6d5b652-8448-4485-bcc1-e886cafdb29f)
+- [003d7b2f481e458aa77d69d29b8bceb3](https://github.com/user-attachments/assets/d2ebbf2d-7877-4376-8f5b-09aaa0a57945)
+- [2х2](https://github.com/user-attachments/assets/ef743274-f2dc-4a53-bd95-922472021174)
+- [2efd0cc8-52c6-429e-a764-59140c399ba6](https://github.com/user-attachments/assets/84fc49e5-2eef-4485-a705-11d24e53fc47)
+- [2e0e0d46932648d49a94072ad633b709](https://github.com/user-attachments/assets/fc247838-717c-4cab-93f2-f99c9eff839c)
+- [2b4e6e8c03bd49f7b65f4839fe55f7fa](https://github.com/user-attachments/assets/2422e3e3-fe86-4d11-9a02-92fad007e5df)
+- [02e9ce46-3b67-41a5-baca-ab3d5dfcee89](https://github.com/user-attachments/assets/485b2946-8ba8-46de-aee8-3b063e9424d4)
+- [1х1х1х1](https://github.com/user-attachments/assets/64cd5ce7-e802-456d-9fd7-a23005302d35)
+- [1х1х1х1 — увеличенная](https://github.com/user-attachments/assets/953cb817-88be-4fee-8847-d637597d60bb)
+- [1х1х1](https://github.com/user-attachments/assets/116773b3-d318-4ae4-98a5-70b7ad979665)
+- [1х1х1 — увеличенная](https://github.com/user-attachments/assets/1d10a463-ae48-4665-b19b-67cb5a2dc6b4)
+- [1х1](https://github.com/user-attachments/assets/b85e845b-916b-41b8-b64a-ef83baa4b718)
+- [1х1 — увеличенная](https://github.com/user-attachments/assets/fd80a460-a987-4594-8245-d0d677271d8a)
+- [1ead9dc69a75086247d72aec2c71cf45_ck8kl514msb3id563j80_image_1](https://github.com/user-attachments/assets/b8e98b0c-5493-4289-9f83-00a922bd27b9)
+- [1c73ee86-fb96-4e8a-a86a-d712b6e71c75](https://github.com/user-attachments/assets/a3a57d22-7eaf-4cb8-a054-8401f558b7f7)
+- [00fb56befd4843f1a07e81bde5be81cd png~tplv-6bxrjdptv7-image](https://github.com/user-attachments/assets/4c01dd7e-f5be-449a-b56d-e70f2f3d6774)
