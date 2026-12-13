@@ -1,0 +1,157 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { useState } from "react";
+import { motion } from "framer-motion";
+import { Braces, Clock, Menu, Shield, Sword, Users, Wind, X } from "lucide-react";
+
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { FactionCard } from "@/components/FactionCard";
+import { factions, VIDEO_EMBED_URL } from "@/lib/data";
+
+const navLinks = [
+  { href: "#about", label: "О игре" },
+  { href: "#factions", label: "Фракции" },
+  { href: "#features", label: "Особенности" },
+  { href: "#mechanics", label: "Механики" },
+  { href: "#components", label: "Компоненты" },
+  { href: "#buy", label: "Купить" },
+];
+
+interface FeatureItem {
+  icon: React.ReactNode;
+  title: string;
+  description: string;
+}
+
+const features: FeatureItem[] = [
+  { icon: <Sword className="h-12 w-12" />, title: "Тактические сражения", description: "Каждая фигура имеет всего 1 единицу здоровья, делая каждое решение критически важным" },
+  { icon: <Shield className="h-12 w-12" />, title: "Смена дня и ночи", description: "Игровой процесс меняется в зависимости от времени суток, влияя на способности фигур" },
+  { icon: <Wind className="h-12 w-12" />, title: "Уникальные фракции", description: "Каждая фракция обладает своими уникальными механиками и картами" },
+  { icon: <Braces className="h-12 w-12" />, title: "Стратегическое управление", description: "Управляйте только двумя фигурами из шести за ход" },
+  { icon: "🛡", title: "Динамичное поле боя", description: "Используйте препятствия и захватывайте ключевые точки для победы" },
+  { icon: "💎", title: "Артефакты силы", description: "Сражайтесь за мощные артефакты, дающие уникальные преимущества" },
+];
+
+const gameComponents = [
+  { name: "Игровые поля", count: 4 },
+  { name: "Памятка по тайлам игрового поля", count: 1 },
+  { name: "Табло день/ночь", count: 1 },
+  { name: "Фракционные листы", count: 4 },
+  { name: "Фишки юнитов", count: 24, note: "(в премиум версии: 3D модели)" },
+  { name: "Фишки препятствий", count: 11 },
+  { name: "Фишки флагов", count: 4 },
+  { name: "Прочие фишки", count: 7 },
+  { name: "Спас монеты", count: 4 },
+  { name: "Игральные карты", count: 160, note: "(по 40 на каждую фракцию)" },
+  { name: "Карты артефакта", count: 10 },
+  { name: "Кубики D4", count: 4 },
+];
+
+const faqItems = [
+  {
+    question: "Сколько человек могут играть в OneLife?",
+    answer: "OneLife предназначена для 2-4 игроков. Возможна как индивидуальная, так и командная игра.",
+  },
+  {
+    question: "Какова средняя продолжительность игры?",
+    answer: "Средняя продолжительность игры составляет 60-120 минут, в зависимости от количества игроков и их опыта.",
+  },
+  {
+    question: "Как работает механика дня и ночи?",
+    answer: "Игра чередует раунды дня и ночи, влияя на способности некоторых фигур и карт. Это добавляет дополнительный уровень стратегии и разнообразия в игровой процесс.",
+  },
+  {
+    question: "Что такое артефакты в игре?",
+    answer: "Артефакты - это мощные предметы на поле боя, которые можно захватить. Игрок, уничтоживший артефакт, получает случайный мощный бонус из колоды артефактов, что может значительно повлиять на ход игры.",
+  },
+];
+
+const conceptArt = [
+  { src: "/concept-art-1.svg", alt: "Концепт-арт 1: крепость людей" },
+  { src: "/concept-art-2.svg", alt: "Концепт-арт 2: леса эльфов" },
+  { src: "/concept-art-3.svg", alt: "Концепт-арт 3: земли нежити" },
+];
+
+export default function LandingPage() {
+  const [email, setEmail] = useState("");
+  const [subscribed, setSubscribed] = useState(false);
+  const [subscribeError, setSubscribeError] = useState<string | null>(null);
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => setMenuOpen(false);
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setSubscribeError(null);
+    try {
+      const res = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email }),
+      });
+      if (res.ok) {
+        setSubscribed(true);
+        setEmail("");
+      } else {
+        setSubscribeError("Проверьте адрес email и попробуйте снова.");
+      }
+    } catch {
+      setSubscribeError("Не удалось отправить запрос. Попробуйте позже.");
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-[url('/background.svg')] bg-cover bg-center bg-fixed text-white">
+      <div className="bg-black bg-opacity-70 min-h-screen">
+        <header className="container mx-auto px-4 py-8">
+          <nav className="flex justify-between items-center">
+            <Image src="/logo.svg" alt="OneLife Logo" width={150} height={50} priority />
+            <div className="hidden md:flex space-x-4 items-center">
+              {navLinks.map((link) => (
+                <Link key={link.href} href={link.href} className="hover:text-red-500 transition-colors">
+                  {link.label}
+                </Link>
+              ))}
+              <Button variant="outline" asChild className="bg-red-600 text-white border-red-600 hover:bg-red-700 transition-colors">
+                <Link href="#buy">Купить сейчас</Link>
+              </Button>
+            </div>
+            <button
+              type="button"
+              onClick={() => setMenuOpen((open) => !open)}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-menu"
+              aria-label={menuOpen ? "Закрыть меню" : "Открыть меню"}
+              className="md:hidden p-2 rounded-md text-white hover:bg-gray-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500"
+            >
+              {menuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </nav>
+          {menuOpen && (
+            <div id="mobile-menu" className="md:hidden mt-4 pb-4 border-b border-gray-700">
+              <div className="flex flex-col space-y-3">
+                {navLinks.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    onClick={closeMenu}
+                    className="py-1 hover:text-red-500 transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+                <Button
+                  variant="outline"
+                  asChild
+                  className="bg-red-600 text-white border-red-600 hover:bg-red-700 transition-colors"
+                >
+                  <Link href="#buy" onClick={closeMenu}>Купить сейчас</Link>
+                </Button>
+              </div>
+            </div>
+          )}
+        </header>
