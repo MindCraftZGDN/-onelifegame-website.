@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 104" width="120" height="104" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="hexes" width="120" height="104" patternUnits="userSpaceOnUse">
+      <rect width="120" height="104" fill="#0b0f14"/>
+      <g fill="none" stroke="#1f2937" stroke-width="1.2">
+        <path d="M60 26 L89.4 43 L89.4 77 L60 94 L30.6 77 L30.6 43 Z"/>
+        <path d="M60 -78 L89.4 -61 L89.4 -27 L60 -10 L30.6 -27 L30.6 -61 Z"/>
+        <path d="M60 130 L89.4 147 L89.4 181 L60 198 L30.6 181 L30.6 147 Z"/>
+        <path d="M0 -26 L29.4 -9 L29.4 25 L0 42 L-29.4 25 L-29.4 -9 Z"/>
+        <path d="M120 -26 L149.4 -9 L149.4 25 L120 42 L90.6 25 L90.6 -9 Z"/>
+        <path d="M0 78 L29.4 95 L29.4 129 L0 146 L-29.4 129 L-29.4 95 Z"/>
+        <path d="M120 78 L149.4 95 L149.4 129 L120 146 L90.6 129 L90.6 95 Z"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="120" height="104" fill="url(#hexes)"/>
+</svg>

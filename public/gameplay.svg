@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e7490"/>
+      <stop offset="0.5" stop-color="#155e75"/>
+      <stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="day" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#fbbf24" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1e3a8a" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <rect width="600" height="400" fill="url(#day)"/>
+
+  <!-- гекс-сетка поля -->
+  <g stroke="#0f172a" stroke-width="2">
+    <!-- вода -->
+    <g fill="#1d4ed8">
+      <path d="M60 210 L100 187 L140 210 L140 256 L100 279 L60 256 Z"/>
+      <path d="M60 302 L100 279 L140 302 L140 348 L100 371 L60 348 Z"/>
+      <path d="M100 256 L140 233 L180 256 L180 302 L140 325 L100 302 Z"/>
+    </g>
+    <!-- трава -->
+    <g fill="#3f6212">
+      <path d="M100 118 L140 95 L180 118 L180 164 L140 187 L100 164 Z"/>
+      <path d="M140 164 L180 141 L220 164 L220 210 L180 233 L140 210 Z"/>
+      <path d="M180 210 L220 187 L260 210 L260 256 L220 279 L180 256 Z"/>
+      <path d="M220 164 L260 141 L300 164 L300 210 L260 233 L220 210 Z"/>
+      <path d="M260 210 L300 187 L340 210 L340 256 L300 279 L260 256 Z"/>
+      <path d="M300 164 L340 141 L380 164 L380 210 L340 233 L300 210 Z"/>
+      <path d="M340 210 L380 187 L420 210 L420 256 L380 279 L340 256 Z"/>
+      <path d="M220 256 L260 233 L300 256 L300 302 L260 325 L220 302 Z"/>
+    </g>
+    <!-- укрепление -->
+    <g fill="#6b7280">
+      <path d="M180 118 L220 95 L260 118 L260 164 L220 187 L180 164 Z"/>
+    </g>
+    <!-- ключевая точка -->
+    <g fill="#dc2626">
+      <path d="M300 72 L340 49 L380 72 L380 118 L340 141 L300 118 Z"/>
+    </g>
+    <!-- лагерь с флагом -->
+    <g fill="#a16207">
+      <path d="M420 164 L460 141 L500 164 L500 210 L460 233 L420 210 Z"/>
+    </g>
+  </g>
+
+  <!-- флаг на ключевой точке -->
+  <g>
+    <line x1="340" y1="141" x2="340" y2="70" stroke="#f8fafc" stroke-width="4"/>
+    <path d="M340 70 L372 82 L340 94 Z" fill="#ef4444"/>
+  </g>
+  <!-- флаг в лагере -->
+  <g>
+    <line x1="460" y1="233" x2="460" y2="162" stroke="#f8fafc" stroke-width="4"/>
+    <path d="M460 162 L492 174 L460 186 Z" fill="#facc15"/>
+  </g>
+
+  <!-- юниты -->
+  <g>
+    <circle cx="220" cy="141" r="14" fill="#1d4ed8" stroke="#e5e7eb" stroke-width="3"/>
+    <circle cx="260" cy="233" r="14" fill="#1d4ed8" stroke="#e5e7eb" stroke-width="3"/>
+    <circle cx="380" cy="164" r="14" fill="#7e22ce" stroke="#e5e7eb" stroke-width="3"/>
+    <circle cx="340" cy="210" r="14" fill="#374151" stroke="#e5e7eb" stroke-width="3"/>
+  </g>
+
+  <!-- табло день/ночь -->
+  <g>
+    <rect x="455" y="24" width="120" height="44" rx="10" fill="#111827" stroke="#4b5563" stroke-width="2"/>
+    <circle cx="485" cy="46" r="12" fill="#fbbf24"/>
+    <path d="M535 34 A12 12 0 1 0 535 58 A9 9 0 1 1 535 34 Z" fill="#e5e7eb"/>
+  </g>
+
+  <text x="24" y="52" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#e5e7eb">OneLife — гексагональное поле боя</text>
+  <text x="24" y="382" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#94a3b8">Заглушка-схема: вода, трава, укрепление, ключевая точка, лагерь и флаги</text>
+</svg>

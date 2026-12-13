@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#064e3b"/>
+      <stop offset="0.6" stop-color="#022c22"/>
+      <stop offset="1" stop-color="#052e16"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#sky2)"/>
+  <circle cx="70" cy="64" r="24" fill="#e7f6ef" opacity="0.85"/>
+  <!-- лес -->
+  <g fill="#14532d">
+    <path d="M130 240 L160 150 L190 240 Z"/>
+    <path d="M180 240 L215 120 L250 240 Z"/>
+    <path d="M240 240 L268 160 L296 240 Z"/>
+    <path d="M90 244 L112 180 L134 244 Z"/>
+    <path d="M300 244 L326 170 L352 244 Z"/>
+  </g>
+  <g fill="#166534">
+    <path d="M200 260 L235 130 L270 260 Z" opacity="0.9"/>
+    <path d="M110 258 L138 170 L166 258 Z" opacity="0.9"/>
+  </g>
+  <rect x="0" y="240" width="400" height="60" fill="#052e16"/>
+  <!-- лучник -->
+  <g stroke="#d1fae5" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M320 230 Q334 200 348 230"/>
+    <line x1="334" y1="204" x2="334" y2="260"/>
+    <line x1="334" y1="210" x2="352" y2="196"/>
+  </g>
+  <text x="20" y="282" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#a7f3d0">Концепт-арт: леса эльфов (заглушка)</text>
+</svg>
