@@ -24,6 +24,16 @@ yarn-error.log*
 
 # local env files
 .env*.local
+.env
+!.env.example
+
+# local subscriber store
+/.data/
+
+# art assets: binaries are not stored in git — restored from CDN at build time
+# (npm run art: scripts/fetch_art.mjs + scripts/process_art.py, see art.manifest.json)
+/photos-src/
+/public/art/
 
 # typescript
 *.tsbuildinfo

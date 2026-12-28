@@ -3,11 +3,17 @@
   "version": "0.1.0",
   "private": true,
   "description": "OneLife — сайт тактической PvP игры в мире средневекового фэнтези (Next.js App Router)",
+  "engines": {
+    "node": ">=23.6"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "smoke": "node scripts/smoke.mjs",
+    "art": "node scripts/fetch_art.mjs && python3 scripts/process_art.py",
+    "test": "node --test tests/*.test.ts"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.1",

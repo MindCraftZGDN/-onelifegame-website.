@@ -1,0 +1,55 @@
+{
+  "_comment": "Арт-ассеты OneLife: источники — GitHub user-attachments из patch-ветки (docs/design-references.md). fetch_art.mjs скачивает оригиналы в photos-src/, process_art.py нарезает их в public/art/. Файлы в public/art/ НЕ хранятся в git (бинарники), а восстанавливаются при сборке.",
+  "assets": [
+    {
+      "file": "photo-05.bin",
+      "url": "https://github.com/user-attachments/assets/7c002b40-d965-4bdc-86f3-3684ca8d1974",
+      "output": "art-elves-queen.jpg"
+    },
+    {
+      "file": "photo-20.bin",
+      "url": "https://github.com/user-attachments/assets/b8e98b0c-5493-4289-9f83-00a922bd27b9",
+      "output": "art-elves-archer.jpg"
+    },
+    {
+      "file": "photo-13.bin",
+      "url": "https://github.com/user-attachments/assets/485b2946-8ba8-46de-aee8-3b063e9424d4",
+      "output": "art-humans-heroes.jpg"
+    },
+    {
+      "file": "photo-11.bin",
+      "url": "https://github.com/user-attachments/assets/fc247838-717c-4cab-93f2-f99c9eff839c",
+      "output": "art-humans-shaman.jpg"
+    },
+    {
+      "file": "photo-06.bin",
+      "url": "https://github.com/user-attachments/assets/e5784211-9c73-4d7e-b123-da18fdfc0d05",
+      "output": "art-infected-creature.jpg"
+    },
+    {
+      "file": "photo-03.bin",
+      "url": "https://github.com/user-attachments/assets/de25f5b6-9634-477b-8d1e-ba7d7606ebee",
+      "output": "art-infected-monster.jpg"
+    },
+    {
+      "file": "photo-02.bin",
+      "url": "https://github.com/user-attachments/assets/24de5a0a-7c6d-4b2b-b43a-f3caaeb41c43",
+      "output": "art-undead-lich.jpg"
+    },
+    {
+      "file": "photo-04.bin",
+      "url": "https://github.com/user-attachments/assets/39c086f3-4f10-4b93-9853-f2ec18e3c3bf",
+      "output": "art-undead-necromancer.jpg"
+    },
+    {
+      "file": "photo-09.bin",
+      "url": "https://github.com/user-attachments/assets/ef743274-f2dc-4a53-bd95-922472021174",
+      "output": "field-pvp.jpg"
+    },
+    {
+      "file": "photo-18.bin",
+      "url": "https://github.com/user-attachments/assets/b85e845b-916b-41b8-b64a-ef83baa4b718",
+      "output": "field-scheme.jpg"
+    }
+  ]
+}

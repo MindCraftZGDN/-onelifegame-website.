@@ -2,6 +2,7 @@
 
 Ссылки на фотографии реального прототипа/набора игры, сохранённые из ветки `MindCraftZGDN-patch-1` (README.md, commit d7e9d4dcac90336ba83e667d58162c7f27bc2cb8). Ветка содержала их в конце README вместе с кодом; здесь они собраны отдельно как материалы для будущего дизайна сайта.
 
+- [6caa12fcc78c4c71a644aa5581a85992.png (uploading)]()
 - [5](https://github.com/user-attachments/assets/fb4ae6ea-88a9-4002-a4d8-60391c8bc038)
 - [005a8b3b-45d4-4e78-b0fc-640add90f291](https://github.com/user-attachments/assets/24de5a0a-7c6d-4b2b-b43a-f3caaeb41c43)
 - [4e04e135-2661-4aaf-8224-1a07a712f649](https://github.com/user-attachments/assets/de25f5b6-9634-477b-8d1e-ba7d7606ebee)
