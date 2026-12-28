@@ -13,3 +13,47 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+/* ── Печать (главным образом — обзор правил /rules) ────────────────────────
+ * Шапка, подвал, фоны и кнопки на бумаге не нужны; текст — чёрным,
+ * заголовки — тёмно-красным (читаемо в ч/б печати).
+ */
+@media print {
+  header,
+  footer {
+    display: none !important;
+  }
+
+  /* Тёмная тема не печатается: белый фон обязателен, иначе текст
+   * из #main-content (тёмный) окажется на тёмной подложке body. */
+  html,
+  body {
+    background: #fff !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  #main-content,
+  #main-content p,
+  #main-content li,
+  #main-content strong,
+  #main-content span {
+    color: #111 !important;
+  }
+
+  #main-content h1,
+  #main-content h2 {
+    color: #7f1d1d !important;
+  }
+
+  #main-content a {
+    color: #7f1d1d !important;
+    text-decoration: underline;
+  }
+
+  section {
+    break-inside: avoid;
+  }
+}
